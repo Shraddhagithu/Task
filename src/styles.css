@@ -1,0 +1,61 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #2980b9, #6dd5fa);
+  transition: background-color 0.7s ease;
+
+  padding: 20px;
+  flex-direction: column;
+}
+.hero {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255,255,255,0.1);
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+
+  
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.weather-card, .forecast-card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s;
+}
+.weather-card:hover, .forecast-card:hover {
+  transform: translateY(-5px);
+}
+.forecast-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  overflow-x: auto;
+  padding-top: 20px;
+}
+.loader {
+  margin: 20px;
+}
+.error {
+  color: #ff4d4f;
+  font-weight: bold;
+  margin: 10px 0;
+}
