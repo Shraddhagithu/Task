@@ -68,3 +68,30 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Weather App ☁️🌡️
+
+## 1. 📖 Project Description
+A single-page **Weather App** that allows users to search for any city and view its **current temperature, weather condition (e.g., Clouds), and humidity**. Built using **React.js** and **OpenWeatherMap API**, the app provides a **responsive and user-friendly interface** with loading and error handling.
+
+## 2. ⚙️ Setup & Installation (Run Locally)
+Follow these steps to run the project locally:
+
+```bash
+git clone https://github.com/yourusername/weather-app.git
+cd weather-app
+npm install
+npm start
+3. 🧪 Running Test Cases
+npm test
+4. 📝 Assumptions & Design Choices
+Used React.js for frontend development.
+
+Weather data is fetched from OpenWeatherMap API.
+
+Implemented loading indicators and error messages.
+
+The app is responsive for desktop and mobile devices.
+
+Component-based structure: SearchBar, WeatherDisplay, Loader.
+
+localStorage optionally stores the last searched city.
